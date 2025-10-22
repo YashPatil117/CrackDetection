@@ -1,0 +1,27 @@
+STRUCTURAL DAMAGE DETECTION REPORT
+==================================================
+
+Image: img
+Structure Type: CONCRETE
+Structure Confidence: 0.471
+Detection Method: improved_structural_analysis
+
+TOTAL CRACKS DETECTED: 2
+------------------------------
+
+CRACK 1:
+  Type: Exposed rebar
+  Confidence: 0.201
+  Area: 6484.3413930553525 pixels (12.88% of image)
+  Center Coordinates: (84, 83)
+  Bounding Box: [65, 0, 104, 166]
+
+CRACK 2:
+  Type: Crack
+  Confidence: 0.155
+  Area: 271.5434513045475 pixels (0.54% of image)
+  Center Coordinates: (218, 148)
+  Bounding Box: [212, 135, 223, 160]
+
+TOTAL CRACK AREA: 6755.8848443599 pixels
+SEVERITY LEVEL: LOW - Minor cracks detected, monitor regularly

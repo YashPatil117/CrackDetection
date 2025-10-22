@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['Crack', 'Exposed rebar', 'Spalling']
+
+roboflow:
+  workspace: crack-ky4uy
+  project: damage_detection-0zts6-czs6t
+  version: 1
+  license: CC BY 4.0
+  url: https://universe .roboflow.com/crack-ky4uy/damage_detection-0zts6-czs6t/dataset/1

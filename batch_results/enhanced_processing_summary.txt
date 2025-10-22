@@ -1,0 +1,57 @@
+ENHANCED BATCH CRACK DETECTION SUMMARY
+==================================================
+Total images processed: 8
+Total cracks detected: 8
+Average cracks per image: 1.00
+Average severity score: 0.950
+
+DETAILED RESULTS:
+--------------------------------------------------
+Image: test_image.jpg
+  Structure: wall (conf: 0.750)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image.jpg
+
+Image: test_image2.jpg
+  Structure: beam (conf: 0.650)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image2.jpg
+
+Image: test_image.jpg
+  Structure: wall (conf: 0.750)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image.jpg
+
+Image: test_image2.jpg
+  Structure: beam (conf: 0.650)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image2.jpg
+
+Image: test_image.jpg
+  Structure: wall (conf: 0.750)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image.jpg
+
+Image: test_image2.jpg
+  Structure: beam (conf: 0.650)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image2.jpg
+
+Image: test_image.jpg
+  Structure: wall (conf: 0.750)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image.jpg
+
+Image: test_image2.jpg
+  Structure: beam (conf: 0.650)
+  Cracks: 1
+  Severity Score: 0.950
+  Output: batch_results\detected_test_image2.jpg
+

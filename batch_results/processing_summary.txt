@@ -1,0 +1,23 @@
+ENHANCED BATCH CRACK DETECTION SUMMARY
+============================================================
+Total images processed: 2
+Total cracks detected: 6
+Average severity score: 0.950
+
+STRUCTURE DISTRIBUTION:
+  beam: 2 images
+
+DETAILED RESULTS:
+------------------------------------------------------------
+Image: img.png
+  Structure: beam (conf: 0.650)
+  Detection Type: detection
+  Cracks: 3
+  Severity Score: 0.950
+
+Image: img.png
+  Structure: beam (conf: 0.650)
+  Detection Type: detection
+  Cracks: 3
+  Severity Score: 0.950
+
